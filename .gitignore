@@ -1,0 +1,26 @@
+# Сборка
+build/
+*.o
+*.so
+*.a
+*.exe
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Docker
+*.log
+
+# Тестовые файлы
+test_*.svg
+
+# Qt
+*.user
+*.pyc
+__pycache__/

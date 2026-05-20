@@ -1,0 +1,11 @@
+build/
+*.o
+*.so
+*.a
+.git/
+.vscode/
+.DS_Store
+*.log
+*.svg
+*.pyc
+__pycache__/
